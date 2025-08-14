@@ -1,0 +1,242 @@
+/* === GLOBAL RESET === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #000000, #0f2027, #203a43, #2c5364);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #eee;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  background: #1e1e2f;
+  color: white;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: #ccc;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  color: #00bcd4;
+  font-weight: bold;
+}
+
+main {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+footer {
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* === HERO SECTION === */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00ffff;
+  margin-bottom: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
+}
+
+.typing {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00ffff;
+  margin-bottom: 1rem;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2.5rem;
+}
+
+.open-to {
+  margin: 2rem 0;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.badge {
+  background: rgba(0, 255, 255, 0.15);
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  color: #00ffff;
+  font-weight: 500;
+  border: 1px solid #00ffff;
+  transition: 0.3s ease;
+}
+
+.badge:hover {
+  background: #00ffff;
+  color: #000;
+  cursor: default;
+}
+
+/* === BUTTON === */
+.glass-btn {
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  color: #00ffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+}
+
+/* === CARD SYSTEM === */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #00bcd4;
+}
+
+.card p {
+  margin-bottom: 1rem;
+}
+
+.card a {
+  text-decoration: none;
+  color: #0077ff;
+  font-weight: bold;
+}
+
+/* === SKILL ICONS === */
+.skill-logo {
+  width: 40px;
+  height: 40px;
+  margin: 0.4rem;
+  vertical-align: middle;
+}
+.rotating-badge {
+  margin-top: 0.5rem;
+  display: inline-block;
+  font-size: 1.2rem;
+  background: rgba(0, 255, 255, 0.15);
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  color: #00ffff;
+  border: 1px solid #00ffff;
+  font-weight: 500;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  opacity: 1;
+}
+
+.assistant {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #999;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  color: #eee;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #00ffff;
+}
+
+.card a {
+  color: #00ffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}

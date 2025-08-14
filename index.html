@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home | Sai Raghavendra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <h1 class="gradient-text">Sai Raghavendra</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="internship.html">Internship</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQEWRsbPZJks4w/profile-displayphoto-crop_800_800/B56Zh890DnHMAI-/0/1754443236664?e=1757548800&v=beta&t=2UVhhf2wSRUR8RGKdIh5aiZku_uco6_1sEqqHhtDYis" alt="Sai Raghavendra" class="profile-pic" />
+
+      <h2 class="typing" id="typing-text"></h2>
+
+      <p>I’m a passionate full-stack developer who thrives on turning ideas into real-world software. I specialize in building modern, responsive apps using React, Python, SQL, and JavaScript. Focused on clean code, scalable architecture, and real user impact.</p>
+
+      <div class="open-to">
+        <p><strong>Open to Role:</strong></p>
+        <div id="rotating-role" class="rotating-badge">Full Stack Developer</div>
+      </div>
+
+      <a href="about.html" class="glass-btn">Explore More</a>
+    <a href="https://drive.google.com/file/d/1zvTM9wpnhOw5jDy2p-x8878sCa3NPlbH/view?usp=sharing" 
+   class="glass-btn" target="_blank">
+  <i class="fas fa-download"></i> Download Resume
+</a>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sai Raghavendra. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Typing + Role Rotator Script -->
+  <script>
+    // Typing effect
+    const text = "Welcome to My Portfolio!";
+    let index = 0;
+    const speed = 80;
+    const typingElement = document.getElementById("typing-text");
+
+    function typeEffect() {
+      if (index < text.length) {
+        typingElement.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, speed);
+      }
+    }
+    window.onload = typeEffect;
+
+   
+    const roles = [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Data Analyst"
+    ];
+    const badge = document.getElementById("rotating-role");
+    let current = 0;
+
+    function rotateRoleBadge() {
+      badge.style.opacity = "0";
+      badge.style.transform = "translateY(-10px)";
+      setTimeout(() => {
+        badge.textContent = roles[current];
+        badge.style.opacity = "1";
+        badge.style.transform = "translateY(0)";
+        current = (current + 1) % roles.length;
+      }, 600);
+    }
+
+    setInterval(rotateRoleBadge, 2500);
+  </script>
+</body>
+</html>
